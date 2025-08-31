@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first website</title>
+    <link rel="icon" type="image/jpg" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section>
+        <header>
+            <h1>Message us</h1>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="About.html">About us</a></li>
+                    <li><a href="form.html">Message us</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="home.html">Home</a></li>
+                    
+                </ul>
+
+            </nav>
+            
+        </header>
+    <main>
+    <form action="login.html">
+        <div class="form">
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" placeholder="ex:Razan" required>
+        <br>
+        <br>
+        <label for="lname">Last name:</label>
+        <input type="text" id="lname" placeholder="ex:Fadhil" rquired>
+        <br>
+        <br>
+        <label for="tel">Phone Number:</label>
+        <input type="tel" id="tel" placeholder="07** *** ****" pattern="[0-9]{4} [0-9]{3} [0-9]{4}">
+        <br>
+        <br>
+        <label for="message">Your message:</label>
+        <textarea id="message" rows="2" cols="15">
+        </textarea>
+        <br>
+        <br>
+        </div>
+        <div id="buttons">
+            <input onclick="dosomething" id=submit type="submit">
+            <input  id="reset" type="reset">
+        </div>
+    </form>
+    </main>
+    <section>
+        <footer>
+            <div id="copy">&copy; Razan Osama</div>
+        </footer>
+    </section>
+</body>
+</html>

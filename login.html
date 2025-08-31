@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first website</title>
+    <link rel="icon" type="image/jpg" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section>
+        <header>
+            <h1>Login</h1>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="About.html">About us</a></li>
+                    <li><a href="form.html">Message us</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="home.html">Home</a></li>
+                    
+                </ul>
+            </nav>
+            
+        </header>
+    <main class="fire">
+        <div class="login-box"> 
+            <h2>Login</h2>
+            <form action="home.html">
+                <label for="Email">Email:</label>
+                <input type="email" id="Email" placeholder="example@gmail.com" required>
+                <br>
+                <br>
+                <label for="Password">Password:</label>
+                <input type="password" id="Password" required>
+                <br>
+                <br>
+                <label for="date">Birthdate:</label>
+                <input type="date" id="date" placeholder="you must be over 18" required>
+                <br>
+                <br>
+                <label for="conditions"> I agree on all terms and conditions  </label>
+                <input type="checkbox" id="conditions" required>
+                <br>
+                <br>
+                <label for="gender">Gender:</label>
+                <label for="m">male</label>
+                <input type="radio" value="Male" id="m" name="gender">
+                <label for="f">Female</label>
+                <input type="radio" id="f" value="Female" name="gender">
+                <br>
+                <br>
+                <button>log in</button>
+            </form>
+        </div>   
+    </main>
+    <section>
+        <footer>
+            <div id="copy">&copy; Razan Osama</div>
+        </footer>
+    </section>
+</body>
+</html>

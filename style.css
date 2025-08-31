@@ -1,0 +1,192 @@
+header{ background-color:#eb6a59;
+    padding: 20px;
+    border-style: 2px solid #4f46e5;
+    border-radius: 5px;
+
+}
+
+form{padding: 80px;
+    margin: 10px;
+
+}
+.form label,
+.form input{color:#eb6a59;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+
+
+}
+#buttons input{
+    all: unset;
+    display: inline-block;
+    padding: 10px 10px;
+    font-family: 'Montserrat', sans-serif;
+    color:white;
+    font-weight:700;
+    border-radius: 5px;
+    background-color:#eb6a59;
+    cursor: pointer;
+    text-align: center;
+
+}
+
+footer{background-color: #eb6a59;
+    padding: 10px 20px;
+    border-style: 2px solid #4f46e5;
+    border-radius: 5px;
+    min-height: 60px;
+    margin-top: 170px;
+    
+    
+
+}
+
+h1{text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    font-size:x-large;
+    padding: top 20px;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    font-weight: 700;
+    
+
+}
+
+body{
+     margin: 0px;
+     background-image: url("Beating\ Heart\ failure\ with\ Ai\ \(2\).png");
+     background-repeat: no-repeat;
+     background-position: center;
+     background-attachment: fixed;
+     background-size: cover;
+     
+}
+.navbar ul{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    
+    
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    margin: 0px;
+    font-family:'Montserrat', sans-serif ;
+
+}
+.navbar a:hover{ 
+    background-color: hsla(0, 10%, 94%, 0.164);
+}
+.navbar li{
+    float: left;
+}
+#copy{text-align: center;
+    color: white;
+    font-family:'Montserrat', sans-serif ;
+    text-overflow:ellipsis;
+    padding: 30px;
+
+}
+#message{ text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    padding: top 20px;
+    color: black;
+    font-weight: bold;
+
+}
+.fire{
+    text-align: center;
+     font-family: 'Montserrat', sans-serif;
+     font-weight: bold;
+     padding: 20px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height: 80vh;
+
+}
+.fire .login-box{background-color:bisque;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width:500px;
+}
+.fire .login-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.fire .login-box label{
+    margin-bottom: 5px;
+
+}
+.fire .login-box .checkbox input{
+    margin-right: 5px;
+}
+.fire .login-box button{background-color: #eb6a59;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+
+}
+.fire .login-box button:hover{
+    background-color: #eb6a59cc;
+}
+#home{font-family:'Montserrat', sans-serif ;
+    text-align:justify;
+    font-weight: bold;
+    color: #eb6a59;
+    font-size: 60px;
+    padding: 160px 100px;
+    margin-bottom: 150px;
+    text-shadow: rgba(0, 0, 0, 0.1);
+
+}
+#image img{border: none;
+    border-radius: 50px;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 200;
+    height: 200;
+    margin: 50px;
+    
+
+}
+#service{text-align: left;
+    font-family:'Montserrat', sans-serif ;
+    padding: 20px;
+    background-color:bisque;
+    border-radius: 30px;
+    margin-left: 20px;
+    margin-right: 50px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: rgb(98, 116, 197);
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#teams{text-align: left;
+    font-family:'Montserrat', sans-serif ;
+    padding: 20px;
+    background-color:bisque;
+    border-radius: 30px;
+    margin-left: 20px;
+    margin-right: 50px;
+    margin-top: 20px;
+    font-weight: bold;
+    color:  rgb(98, 116, 197);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#teams ul{
+    list-style-type: none;
+}
+#service ul{
+    list-style-type: none;
+}
